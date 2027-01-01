@@ -1,48 +1,43 @@
 # Prashant Upadhyay
 
-### Cybersecurity | Governance, Risk & Compliance | Cyber Resilience
+**Cybersecurity · AI Governance · Governance, Risk & Compliance · Digital Trust**
 
-I am a UK-based IT and cybersecurity professional with approximately 20 years of experience across enterprise technology, infrastructure security, IT risk, governance and service delivery.
+I am a UK-based IT and cybersecurity professional with approximately 20 years of enterprise technology experience, including infrastructure security, IT risk, governance, cyber resilience and service transformation.
 
-My professional interests include cybersecurity governance, operational resilience, AI-assisted risk management, fraud investigation and digital trust.
+I founded [CyberSecureHub](https://prashant-grc.github.io/CyberSecureHub/) as an independent educational and knowledge-sharing initiative to develop practical cybersecurity resources, explore emerging AI-enabled risks and encourage collaboration.
 
-## Professional Expertise
+## Public projects
 
-- Cybersecurity and infrastructure security
-- Governance, Risk & Compliance (GRC)
-- IT risk management and security governance
-- Enterprise technology and service transformation
-- Security operations and cyber resilience
-- AI-driven approaches to security and risk
+| Project | Contribution and status |
+| --- | --- |
+| [CyberSecureHub](https://github.com/prashant-grc/CyberSecureHub) | Founder and maintainer of the public educational website |
+| [AI-GRC Toolkit](https://github.com/prashant-grc/AI-GRC-Toolkit) | Initial public risk assessment framework and companion Excel risk register, available for community feedback |
 
-## Professional Certifications
+### Current research interests
+
+- AI governance and risk assessment
+- AI-assisted fraud investigation and digital evidence
+- Cyber resilience and security control effectiveness
+- Trustworthy technology and responsible AI
+
+Research on AI-driven GRC and AI-assisted fraud investigations is in development. Publications will be linked when available.
+
+## Professional expertise
+
+Cybersecurity and infrastructure security · Enterprise technology and service transformation · IT risk management · Security operations · GRC and cyber resilience.
+
+## Certifications
 
 - CISA — Certified Information Systems Auditor
 - CISM — Certified Information Security Manager
 - ISO/IEC 27001 Lead Auditor
 - Google Cybersecurity Certificate
 
-## Featured Projects
+## Connect and collaborate
 
-### CyberSecureHub
-An independent public platform for practical cybersecurity knowledge, research and resources.
+- [CyberSecureHub website](https://prashant-grc.github.io/CyberSecureHub/)
+- [GitHub projects](https://github.com/prashant-grc)
+- [LinkedIn](https://www.linkedin.com/in/prashant-upadhyay-85759aa/)
+- [YouTube — CyberSecureHubGlobal](https://www.youtube.com/@CyberSecureHubGlobal)
 
-[Visit CyberSecureHub](https://prashant-grc.github.io/CyberSecureHub/)
-
-### AI-GRC Toolkit
-A repository for developing practical resources for AI-driven governance, risk and compliance.
-
-[Explore AI-GRC Toolkit](https://github.com/prashant-grc/AI-GRC-Toolkit)
-
-## Research Interests
-
-- AI-driven Governance, Risk & Compliance
-- AI-assisted fraud investigation
-- Responsible AI and security governance
-- Cyber resilience and digital trust
-
-## Collaboration
-
-I welcome professional collaboration, knowledge sharing and discussions on cybersecurity, risk governance and responsible technology.
-
-[Explore my GitHub projects](https://github.com/prashant-grc)
+The public resources are independent educational drafts; they do not represent employer or client positions, certification or validated effectiveness. Please do not share confidential or personal information in public discussions.
